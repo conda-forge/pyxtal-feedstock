@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pyxtal
-  version: "1.1.5"
+  version: "1.1.6"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/pyxtal-${{ version }}.tar.gz
-  sha256: c092697939bd82a2bfe13f2dab289c645b27f2283d1919898495485f18ede710
+  sha256: e659a880385c1a4ee4dbaac51cde77e887d2521e894a0b7f78dfef0dda1776d7
 
 build:
   number: 0
